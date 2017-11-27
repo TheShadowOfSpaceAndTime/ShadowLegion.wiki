@@ -1,1 +1,2 @@
 Welcome to the ShadowLegion wiki!
+So far Its a one man place, But Build this up, Maybe... We could be friends, The ShadowLegion is hell bent on making codes with the force of shadows built within it. Help us become great again.
